@@ -1,0 +1,8 @@
+dist/
+node_modules/
+__pycache__/
+*.pyc
+*.ipk
+personal-logos/
+local-logos.json
+.env

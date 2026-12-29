@@ -1,0 +1,259 @@
+{
+  "api": 1,
+  "settings": [
+    {
+      "key": "layout",
+      "type": "select",
+      "label": "Layout",
+      "default": "auto",
+      "options": [
+        {
+          "value": "auto",
+          "label": "Automatic"
+        },
+        {
+          "value": "row",
+          "label": "Single row"
+        },
+        {
+          "value": "grid",
+          "label": "Grid"
+        }
+      ],
+      "group": "Layout"
+    },
+    {
+      "key": "columns",
+      "type": "number",
+      "label": "Maximum columns",
+      "default": 6,
+      "min": 2,
+      "max": 8,
+      "step": 1,
+      "group": "Layout"
+    },
+    {
+      "key": "size",
+      "type": "select",
+      "label": "Tile size",
+      "default": "large",
+      "options": [
+        {
+          "value": "small",
+          "label": "Small"
+        },
+        {
+          "value": "normal",
+          "label": "Medium"
+        },
+        {
+          "value": "large",
+          "label": "Large"
+        }
+      ],
+      "group": "Layout"
+    },
+    {
+      "key": "position",
+      "type": "select",
+      "label": "Position",
+      "default": "bottom",
+      "options": [
+        {
+          "value": "bottom",
+          "label": "Bottom"
+        },
+        {
+          "value": "center",
+          "label": "Centre"
+        },
+        {
+          "value": "top",
+          "label": "Top"
+        }
+      ],
+      "group": "Layout"
+    },
+    {
+      "key": "offset",
+      "type": "number",
+      "label": "Edge distance (%)",
+      "default": 6,
+      "min": 2,
+      "max": 18,
+      "step": 1,
+      "group": "Layout"
+    },
+    {
+      "key": "theme",
+      "type": "select",
+      "label": "Appearance",
+      "default": "black",
+      "options": [
+        {
+          "value": "black",
+          "label": "OLED black"
+        },
+        {
+          "value": "smoke",
+          "label": "Translucent black"
+        }
+      ],
+      "group": "Appearance"
+    },
+    {
+      "key": "portLabels",
+      "type": "toggle",
+      "label": "Show HDMI port under custom name",
+      "default": false,
+      "group": "Appearance"
+    },
+    {
+      "key": "activeDot",
+      "type": "toggle",
+      "label": "Show current input indicator",
+      "default": true,
+      "group": "Appearance"
+    },
+    {
+      "key": "outline",
+      "type": "toggle",
+      "label": "Show dock outline",
+      "default": true,
+      "group": "Appearance"
+    },
+    {
+      "key": "initialFocus",
+      "type": "select",
+      "label": "Initial focus",
+      "default": "active",
+      "options": [
+        {
+          "value": "active",
+          "label": "Current input"
+        },
+        {
+          "value": "first",
+          "label": "First tile"
+        },
+        {
+          "value": "last",
+          "label": "Last selected"
+        }
+      ],
+      "group": "Behaviour"
+    },
+    {
+      "key": "autoClose",
+      "type": "number",
+      "label": "Input bar timeout (seconds, 0 = off)",
+      "default": 6,
+      "min": 0,
+      "max": 60,
+      "step": 1,
+      "group": "Behaviour"
+    },
+    {
+      "key": "activeClose",
+      "type": "number",
+      "label": "Timeout when highlighted input is active",
+      "default": 3,
+      "min": 1,
+      "max": 60,
+      "step": 1,
+      "group": "Behaviour"
+    },
+    {
+      "key": "wrap",
+      "type": "toggle",
+      "label": "Wrap navigation",
+      "default": true,
+      "group": "Behaviour"
+    },
+    {
+      "key": "syncCatalogue",
+      "type": "toggle",
+      "label": "Use Glasshouse names, order and pictures (experimental)",
+      "default": true,
+      "group": "Inputs"
+    },
+    {
+      "key": "hideUnused",
+      "type": "toggle",
+      "label": "Hide unused HDMI ports when detected",
+      "default": true,
+      "group": "Inputs"
+    },
+    {
+      "key": "liveTV",
+      "type": "toggle",
+      "label": "Include Live TV",
+      "default": true,
+      "group": "Inputs"
+    },
+    {
+      "key": "order",
+      "type": "text",
+      "label": "Input order / visible ports",
+      "default": "",
+      "maxLength": 60,
+      "help": "Blank = automatic. Example: 1,2,3,4,live. Only listed ports are shown.",
+      "group": "Inputs"
+    },
+    {
+      "key": "name1",
+      "type": "text",
+      "label": "HDMI 1 name",
+      "default": "",
+      "maxLength": 60,
+      "help": "Blank = TV name; otherwise override it.",
+      "group": "Inputs"
+    },
+    {
+      "key": "name2",
+      "type": "text",
+      "label": "HDMI 2 name",
+      "default": "",
+      "maxLength": 60,
+      "help": "Blank = TV name; otherwise override it.",
+      "group": "Inputs"
+    },
+    {
+      "key": "name3",
+      "type": "text",
+      "label": "HDMI 3 name",
+      "default": "",
+      "maxLength": 60,
+      "help": "Blank = TV name; otherwise override it.",
+      "group": "Inputs"
+    },
+    {
+      "key": "name4",
+      "type": "text",
+      "label": "HDMI 4 name",
+      "default": "",
+      "maxLength": 60,
+      "help": "Blank = TV name; otherwise override it.",
+      "group": "Inputs"
+    },
+    {
+      "key": "shortcuts",
+      "type": "text",
+      "label": "Extra app shortcuts",
+      "default": "",
+      "maxLength": 500,
+      "help": "Separate with semicolons; e.g. Plex|com.plexapp.plex; YouTube|youtube.leanback.v4. App IDs must be installed.",
+      "group": "Inputs"
+    }
+  ],
+  "actions": [
+    {
+      "id": "compact",
+      "label": "Open compact row"
+    },
+    {
+      "id": "grid",
+      "label": "Open grid"
+    }
+  ]
+}

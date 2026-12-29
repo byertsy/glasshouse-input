@@ -1,0 +1,26 @@
+@font-face{font-family:Outfit;src:url('fonts/Outfit-Regular.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:transparent;color:#fff;font:400 1.35vw Outfit,"LG Smart UI",sans-serif}
+#stage{position:absolute;left:0;right:0;top:0;bottom:0;display:-webkit-flex;display:flex;-webkit-align-items:flex-end;align-items:flex-end;-webkit-justify-content:center;justify-content:center;padding:0 4vw 6vh;pointer-events:none}
+#stage.center{-webkit-align-items:center;align-items:center;padding:0 4vw}
+#stage.top{-webkit-align-items:flex-start;align-items:flex-start}
+.dock{pointer-events:auto;max-width:92vw;background:#000;border-radius:1.67vw;padding:.72vw 1.04vw;border:1px solid rgba(255,255,255,.55);text-align:center}
+.dock.smoke{background:rgba(0,0,0,.88)}
+.dock.no-outline{border-color:transparent}
+.row{display:-webkit-flex;display:flex;-webkit-justify-content:center;justify-content:center}
+.tile{display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column;-webkit-justify-content:center;justify-content:center;-webkit-align-items:center;align-items:center;position:relative;border:2px solid transparent;border-radius:1.25vw;background:transparent;color:#fff;font:inherit;margin:.31vw;padding:.3vw .5vw;min-width:0;cursor:pointer;outline:none;overflow:hidden}
+.tile.focus{border-color:#f5f5f5}
+.tile:active{background:rgba(255,255,255,.08)}
+.tile .art{width:100%;height:64%;position:relative;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;margin-bottom:.2vw}
+.art img{width:100%;height:100%;object-fit:contain;display:block}
+.fallback{display:block;position:absolute;left:0;right:0;top:0;bottom:0;background-position:center;background-repeat:no-repeat;background-size:53% 75%;background-image:url('input.png')}
+.fallback.tv{background-image:url('tv.png')}
+.fallback.app{background-image:url('app.png')}
+.label,.port{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.label{font-size:inherit;line-height:1.25}
+.port{font-size:.85vw;color:#aaa;margin-top:.12vw}
+.dot{position:absolute;right:.65vw;top:.65vw;width:.47vw;height:.47vw;border-radius:50%;background:#5af4ac}
+#pages{font-size:.95vw;color:#bbb;line-height:1.5;margin-top:.2vw}
+#status{font-size:1.1vw;line-height:1.35;padding:.4vw .5vw;color:#ddd;max-width:80vw}
+#status:empty,#pages:empty{display:none}
+#status.error{color:#ffb7ad}
